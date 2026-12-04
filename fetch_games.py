@@ -9,6 +9,11 @@ A season is named by the year it starts: games_2025.csv is the 2025-26 season
 finished games with scores and upcoming games with blank scores (so the schedule
 fills in automatically), plus tournament games once they are scheduled. Out-of-state
 teams keep MHSAA's state tag, e.g. "Toledo St John's Jesuit (OH)".
+
+Scores MHSAA has wrong go in score_corrections.csv (date, home, away, home_score,
+away_score, note; leave the scores blank to drop a result whose real score isn't
+known). They're applied after every download so the fix survives updates. Any
+score over MAX_POINTS is treated as unknown automatically.
 """
 import csv
 import json
@@ -21,6 +26,10 @@ URL = ("https://my.mhsaa.com//DesktopModules/MHSAA-Endpoint/handlers/ContestWith
        "?Method=ScoreCenterSearch&StartDate={start}&EndDate={end}&Sport={sport}&Level=V")
 SPORT = "BBB"  # boys basketball ("GBB" is girls)
 FIELDS = ["date", "home", "away", "home_score", "away_score"]
+CORRECTIONS_FILE = "score_corrections.csv"
+# No high school game comes close (the highest real score 2012-13 to 2025-26 is 127);
+# anything above this is a data-entry error, e.g. 254-0 in 2023-24
+MAX_POINTS = 150
 
 # Level tags MHSAA sometimes appends to a team name, e.g. "Coldwater (V)"
 LEVEL_TAG = re.compile(r"\s*\((V|BV|JV|FR)\)\s*$")
@@ -52,7 +61,7 @@ def score(value):
 def fetch_season(season):
     """All varsity games from November of `season` through April of the next year."""
     url = URL.format(start=f"{season}-11-01", end=f"{int(season) + 1}-04-30", sport=SPORT)
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (mi-football-predictor)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (mi-basketball-predictor)"})
     with urllib.request.urlopen(req, timeout=120) as resp:
         rows = json.load(resp)
 
@@ -63,6 +72,8 @@ def fetch_season(season):
         if not home or not away or not day:
             continue
         hs, as_ = score(r.get("HostScore")), score(r.get("AwayScore"))
+        if hs != "" and as_ != "" and max(hs, as_) > MAX_POINTS:
+            hs = as_ = ""  # impossible score; the real one isn't known
         if hs != "" and as_ != "" and hs == as_:
             # Unreported results sometimes show as 0-0; basketball games can't end tied
             hs = as_ = ""
@@ -98,6 +109,22 @@ def describe_changes(old, new):
     return f"{added} new, {scored} newly scored, {changed} corrected, {removed} removed"
 
 
+def apply_corrections(games, path=CORRECTIONS_FILE):
+    """Override MHSAA's score for each game listed in score_corrections.csv."""
+    fixes = {}
+    for c in read_existing(path):
+        fixes[(c["date"],) + tuple(sorted([c["home"], c["away"]]))] = c
+    applied = 0
+    for g in games:
+        c = fixes.get((g["date"],) + tuple(sorted([g["home"], g["away"]])))
+        if c is None:
+            continue
+        g["home"], g["away"] = c["home"], c["away"]
+        g["home_score"], g["away_score"] = score(c["home_score"]), score(c["away_score"])
+        applied += 1
+    return applied
+
+
 def main(seasons):
     for season in seasons:
         path = f"games_{season}.csv"
@@ -113,12 +140,14 @@ def main(seasons):
                 if is_oos(g["home"]) and is_oos(g["away"])
                 and (g["date"],) + tuple(sorted([g["home"], g["away"]])) not in have]
         games = sorted(games + kept, key=lambda g: (g["date"], g["home"], g["away"]))
+        fixed = apply_corrections(games)
         with open(path, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=FIELDS)
             w.writeheader()
             w.writerows(games)
         played = sum(1 for g in games if g["home_score"] != "")
-        print(f"{season}: {len(games)} games ({played} played) -> {path}  [{describe_changes(old, games)}]")
+        note = f", {fixed} corrected from {CORRECTIONS_FILE}" if fixed else ""
+        print(f"{season}: {len(games)} games ({played} played) -> {path}  [{describe_changes(old, games)}{note}]")
 
 
 def current_season(today=None):
