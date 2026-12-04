@@ -27,9 +27,9 @@ URL = ("https://my.mhsaa.com//DesktopModules/MHSAA-Endpoint/handlers/ContestWith
 SPORT = "BBB"  # boys basketball ("GBB" is girls)
 FIELDS = ["date", "home", "away", "home_score", "away_score"]
 CORRECTIONS_FILE = "score_corrections.csv"
-# No high school game comes close (the highest real score 2012-13 to 2025-26 is 127);
-# anything above this is a data-entry error, e.g. 254-0 in 2023-24
-MAX_POINTS = 150
+# Above the state record for one team (171, in a 171-94 game); anything higher is a
+# data-entry error, e.g. 254-0 in 2023-24. The highest score 2012-13 to 2025-26 is 127.
+MAX_POINTS = 200
 
 # Level tags MHSAA sometimes appends to a team name, e.g. "Coldwater (V)"
 LEVEL_TAG = re.compile(r"\s*\((V|BV|JV|FR)\)\s*$")
