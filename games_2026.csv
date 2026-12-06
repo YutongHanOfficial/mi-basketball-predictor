@@ -47,7 +47,6 @@ date,home,away,home_score,away_score
 2026-11-30,Felch North Dickinson,Norway,37,54
 2026-11-30,Ferndale University,Detroit Jalen Rose Leadership Academy,68,43
 2026-11-30,Fife Lake Forest Area,Wolverine,48,49
-2026-11-30,Flat Rock,To Be Determined,,
 2026-11-30,Flint New Standard Academy,Carrollton,79,76
 2026-11-30,Fowlerville,Brighton Charyl Stockwell Prep,58,46
 2026-11-30,Fulton,Saranac,48,61
@@ -430,7 +429,7 @@ date,home,away,home_score,away_score
 2026-12-03,Peshtigo (WI),Sturgeon Bay (WI),,
 2026-12-03,Pickford,Alanson,55,10
 2026-12-03,Plymouth Christian Academy,Lutheran Westland,75,47
-2026-12-03,Pontiac Academy for Excellence,Hamtramck Oakland International Academy,21,0
+2026-12-03,Pontiac Academy for Excellence,Hamtramck Oakland International Academy,21,59
 2026-12-03,Powers North Central,Rapid River,35,36
 2026-12-03,Riverview,Trenton,48,36
 2026-12-03,Rochester Hills Stoney Creek,Utica Ford,71,67
@@ -454,7 +453,7 @@ date,home,away,home_score,away_score
 2026-12-04,Adrian,Adrian Madison,47,54
 2026-12-04,Allegan,Watervliet,65,50
 2026-12-04,Allen Park,Taylor,65,46
-2026-12-04,Almont,Brown City,,
+2026-12-04,Almont,Brown City,49,27
 2026-12-04,Alpena,Hillman,70,41
 2026-12-04,Ann Arbor Greenhills,Marine City Cardinal Mooney,41,59
 2026-12-04,Ann Arbor Pioneer,Plymouth,54,55
@@ -490,7 +489,7 @@ date,home,away,home_score,away_score
 2026-12-04,Byron Center Zion Christian,Comstock Park,54,46
 2026-12-04,Cadillac,McBain,46,43
 2026-12-04,Calumet,Wakefield-Marenisco,34,54
-2026-12-04,Camden-Frontier,Colon,,
+2026-12-04,Camden-Frontier,Colon,41,47
 2026-12-04,Canton,Jackson,54,82
 2026-12-04,Capac,Marlette,51,59
 2026-12-04,Carleton Airport,Wyandotte Roosevelt,46,52
@@ -519,7 +518,6 @@ date,home,away,home_score,away_score
 2026-12-04,Detroit Cody,Detroit University Prep Art & Design,12,50
 2026-12-04,Detroit Communication Media Arts,Detroit Western,42,66
 2026-12-04,Detroit Community,Detroit Northwestern,,
-2026-12-04,Detroit Leadership Academy,Pontiac Academy for Excellence,,
 2026-12-04,Detroit Lincoln-King,Berkley,54,45
 2026-12-04,Detroit Osborn,Taylor Trillium Academy,71,41
 2026-12-04,Detroit Southeastern,Detroit Denby,29,45
@@ -537,9 +535,9 @@ date,home,away,home_score,away_score
 2026-12-04,Evart,Roscommon,56,6
 2026-12-04,Farwell,Harrison,25,56
 2026-12-04,Ferndale,Detroit Catholic Central,76,61
-2026-12-04,Flat Rock,Tecumseh,100,99
+2026-12-04,Flat Rock,Tecumseh,64,62
 2026-12-04,Flint Powers Catholic,Clio,72,66
-2026-12-04,Fowler,Saranac,,
+2026-12-04,Fowler,Saranac,61,29
 2026-12-04,Frankenmuth,Alma,64,43
 2026-12-04,Frankfort,Buckley,65,33
 2026-12-04,Fremont,Whitehall,49,58
@@ -561,7 +559,7 @@ date,home,away,home_score,away_score
 2026-12-04,Hart,Montague,65,43
 2026-12-04,Haslett,Mason,,
 2026-12-04,Holland Black River,Galesburg-Augusta,45,70
-2026-12-04,Holland Calvary,Holland Homeschoolers,,
+2026-12-04,Holland Calvary,Holland Homeschoolers,55,35
 2026-12-04,Holland Christian,Grand Rapids NorthPointe Christian,41,57
 2026-12-04,Holland West Ottawa,Spring Lake,72,38
 2026-12-04,Holly,Royal Oak,44,38
@@ -576,6 +574,7 @@ date,home,away,home_score,away_score
 2026-12-04,Johannesburg-Lewiston,Mancelona,37,60
 2026-12-04,Kalamazoo Central,Portage Central,62,68
 2026-12-04,Kalamazoo Christian,Parchment,46,27
+2026-12-04,Kimball Christian Academy,To Be Determined,,
 2026-12-04,Kimball Landmark Academy,St Clair,,
 2026-12-04,Kinross Maplewood Baptist,Munising Baptist,70,12
 2026-12-04,Lake City,Manton,64,31
@@ -600,6 +599,7 @@ date,home,away,home_score,away_score
 2026-12-04,Mason County Central,Shelby,52,23
 2026-12-04,Mason County Eastern,Bear Lake,50,61
 2026-12-04,Melvindale Academy for Business & Tech,Detroit Crockett Midtown Science & Medicine,44,76
+2026-12-04,Menominee,Midland,60,27
 2026-12-04,Merrill,Vestaburg,19,53
 2026-12-04,Mesick,Kalkaska,50,53
 2026-12-04,Midland Dow,Davison,64,69
@@ -706,7 +706,7 @@ date,home,away,home_score,away_score
 2026-12-05,Elk Rapids,Kingsford,48,59
 2026-12-05,Elk Rapids,To Be Determined,,
 2026-12-05,Farmington,Ypsilanti Community,60,21
-2026-12-05,Flint Hamady,Flint Carman-Ainsworth,,
+2026-12-05,Flint Hamady,Flint Carman-Ainsworth,55,66
 2026-12-05,Flint New Standard Academy,International Academy of Flint,33,49
 2026-12-05,Flushing,Saginaw United,65,68
 2026-12-05,Fruitport,Ludington,49,37
@@ -756,6 +756,7 @@ date,home,away,home_score,away_score
 2026-12-07,Byron Center,Grand Rapids Forest Hills Central,,
 2026-12-07,Caledonia,To Be Determined,,
 2026-12-07,Canton Prep,Inkster American International Academy,,
+2026-12-07,Capac,Kimball Christian Academy,,
 2026-12-07,Carney-Nadeau,Stephenson,,
 2026-12-07,Caro,Essexville Garber,,
 2026-12-07,Cassopolis,Niles Brandywine,,
@@ -883,7 +884,6 @@ date,home,away,home_score,away_score
 2026-12-08,DeWitt,Holt,,
 2026-12-08,Dearborn Advanced Tech Academy,Detroit Lincoln-King,,
 2026-12-08,Detroit Catholic Central,Saginaw United,,
-2026-12-08,Detroit Community,Pontiac Academy for Excellence,,
 2026-12-08,Detroit Denby,Detroit Crockett Midtown Science & Medicine,,
 2026-12-08,Detroit East English,Detroit Davis Aerospace,,
 2026-12-08,Detroit Henry Ford,Detroit Cody,,
@@ -1961,7 +1961,6 @@ date,home,away,home_score,away_score
 2026-12-17,Jackson Christian,Hillsdale Academy,,
 2026-12-17,Kalamazoo Loy Norrix,Richland Gull Lake,,
 2026-12-17,Kalamazoo Phoenix,St Joseph Our Lady of the Lake Catholic,,
-2026-12-17,Kimball Christian Academy,New Haven Merritt Academy,,
 2026-12-17,Kimball Landmark Academy,Flint Cultural Center Academy HS,,
 2026-12-17,Kingsford,Marquette,,
 2026-12-17,Lansing Sexton,Olivet,,
@@ -1980,6 +1979,7 @@ date,home,away,home_score,away_score
 2026-12-17,Mount Pleasant Sacred Heart,Carson City-Crystal,,
 2026-12-17,Muskegon Oakridge,Ludington,,
 2026-12-17,New Baltimore Anchor Bay,Madison Heights Lamphere,,
+2026-12-17,New Haven Merritt Academy,Kimball Christian Academy,,
 2026-12-17,New Haven Merritt Academy,Kimball New Life Christian,,
 2026-12-17,North Adams-Jerome,Litchfield,,
 2026-12-17,North Branch,Almont,,
@@ -3383,7 +3383,6 @@ date,home,away,home_score,away_score
 2027-01-08,Petoskey,Traverse City St Francis,,
 2027-01-08,Pewamo-Westphalia,Dansville,,
 2027-01-08,Plainwell,Otsego,,
-2027-01-08,Pontiac Academy for Excellence,Dearborn Riverside Academy West,,
 2027-01-08,Port Huron,Utica Ford,,
 2027-01-08,Portage Central,Richland Gull Lake,,
 2027-01-08,Portage Northern,St Joseph,,
