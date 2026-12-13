@@ -1229,7 +1229,7 @@ date,home,away,home_score,away_score
 2026-12-11,Dearborn Fordson,Riverview,63,66
 2026-12-11,Dearborn Heights Annapolis,Taylor Prep,55,35
 2026-12-11,Detroit Aztec Eagles Academy,Melvindale,,
-2026-12-11,Detroit Cass Tech,Romulus Summit Academy North,52,71
+2026-12-11,Detroit Cass Tech,Romulus Summit Academy North,52,77
 2026-12-11,Detroit Cody,Detroit Crockett Midtown Science & Medicine,56,24
 2026-12-11,Detroit Communication Media Arts,Detroit Davis Aerospace,66,18
 2026-12-11,Detroit Country Day,Jackson Lumen Christi,77,47
@@ -1391,7 +1391,7 @@ date,home,away,home_score,away_score
 2026-12-11,Southfield Christian,Grosse Pointe Woods University Liggett,41,34
 2026-12-11,Sparta,Ada Forest Hills Eastern,43,54
 2026-12-11,St Clair Shores Lake Shore,Romeo,,
-2026-12-11,St Clair Shores Lakeview,Clawson,,
+2026-12-11,St Clair Shores Lakeview,Clawson,66,41
 2026-12-11,St Clair Shores South Lake,Grosse Pointe North,51,56
 2026-12-11,St Ignace,Alcona,70,29
 2026-12-11,St Joseph,Battle Creek Lakeview,64,58
@@ -1420,12 +1420,12 @@ date,home,away,home_score,away_score
 2026-12-11,Warren De La Salle Collegiate,Brighton,65,54
 2026-12-11,Waterford Mott,Waterford Kettering,71,32
 2026-12-11,Watersmeet,Bessemer,,
-2026-12-11,Watervliet,Coloma,,
+2026-12-11,Watervliet,Coloma,35,48
 2026-12-11,Wayland,Hopkins,73,48
 2026-12-11,Westland Universal Learning Academy,Dearborn Heights Star International,29,61
 2026-12-11,Whitmore Lake,Brighton Charyl Stockwell Prep,65,39
 2026-12-11,Williamston,Lansing Eastern,67,64
-2026-12-11,Wolverine,Boyne Falls,,
+2026-12-11,Wolverine,Boyne Falls,34,14
 2026-12-11,Wyandotte Roosevelt,Southgate Anderson,46,23
 2026-12-11,Wyoming Lee,Muskegon Catholic Central,46,45
 2026-12-11,Wyoming Potter's House Christian,Grand Rapids NorthPointe Christian,47,62
@@ -1438,7 +1438,7 @@ date,home,away,home_score,away_score
 2026-12-12,Alma,Central Montcalm,80,45
 2026-12-12,Arts & Technology Academy of Pontiac,Grosse Ile,78,72
 2026-12-12,Benzie Central,Harbor Springs,44,36
-2026-12-12,Bloomfield Hills Brother Rice,Ferndale,,
+2026-12-12,Bloomfield Hills Brother Rice,Ferndale,77,82
 2026-12-12,Brighton Livingston Christian,Jackson Christian,78,26
 2026-12-12,Caseville,Au Gres-Sims,73,52
 2026-12-12,Center Line Prep Academy,Detroit Lincoln-King,,
@@ -1446,14 +1446,14 @@ date,home,away,home_score,away_score
 2026-12-12,Dearborn Advanced Tech Academy,Detroit Western,,
 2026-12-12,Detroit Country Day,Roseville,58,66
 2026-12-12,Detroit East English,Warren Michigan Collegiate,76,48
-2026-12-12,Detroit University Prep Science & Math,Lansing Everett,,
+2026-12-12,Detroit University Prep Science & Math,Lansing Everett,42,51
 2026-12-12,Ecorse,To Be Determined,,
 2026-12-12,Grand Rapids Forest Hills Central,Grandville,39,69
 2026-12-12,Grand Rapids Kenowa Hills,Marquette,62,75
-2026-12-12,Grand Rapids South Christian,Rockford,,
-2026-12-12,Hanover-Horton,Homer,,
-2026-12-12,Harrison Township L'Anse Creuse,Macomb L'Anse Creuse North,,
-2026-12-12,Holland West Ottawa,Grand Rapids Christian,,
+2026-12-12,Grand Rapids South Christian,Rockford,47,73
+2026-12-12,Hanover-Horton,Homer,72,56
+2026-12-12,Harrison Township L'Anse Creuse,Macomb L'Anse Creuse North,40,69
+2026-12-12,Holland West Ottawa,Grand Rapids Christian,47,44
 2026-12-12,Holt,Detroit Cass Tech,94,97
 2026-12-12,Howell,South Lyon,59,44
 2026-12-12,Hudsonville Unity Christian,Grand Rapids Catholic Central,52,77
@@ -1465,15 +1465,15 @@ date,home,away,home_score,away_score
 2026-12-12,Marshall,Adrian Madison,50,49
 2026-12-12,Muskegon,Ypsilanti Lincoln,65,58
 2026-12-12,Muskegon Mona Shores,Mount Pleasant,,
-2026-12-12,North Muskegon,To Be Determined,,
+2026-12-12,North Muskegon,Traverse City Christian,47,50
 2026-12-12,Oregon Cardinal Stritch (OH),Toledo Maumee Valley (OH),,
-2026-12-12,Pontiac Academy for Excellence,Lansing Waverly,,
+2026-12-12,Pontiac Academy for Excellence,Lansing Waverly,72,82
 2026-12-12,Richmond,Warren Cousino,,
-2026-12-12,River Rouge,Hamtramck,,
+2026-12-12,River Rouge,Hamtramck,69,52
+2026-12-12,Rockford,"Grand Rapids South Christian, Hudsonville Unity Christian, Holland West Ottawa, Hudsonville, Grand Rapids Catholic Central, Grand Rapids Forest Hills Central, Grand Rapids Christian, Grandville, Rochester Adams",,
 2026-12-12,St Joseph Michigan Lutheran,Great Plains Lutheran (SD),54,53
-2026-12-12,Traverse City Christian,To Be Determined,,
 2026-12-12,Warren Lincoln,Detroit Catholic Central,62,85
-2026-12-12,Wayne Memorial,East Kentwood,,
+2026-12-12,Wayne Memorial,East Kentwood,40,59
 2026-12-12,Wyoming Tri-unity Christian,Traverse City Central,37,33
 2026-12-13,Grand Ledge,Jackson,,
 2026-12-13,Lansing Eastern,East Lansing,,
@@ -2238,6 +2238,7 @@ date,home,away,home_score,away_score
 2026-12-19,Milan,Temperance Bedford,,
 2026-12-19,Mount Clemens,To Be Determined,,
 2026-12-19,Mount Pleasant,Shepherd,,
+2026-12-19,Muskegon,Jackson Alternative School,,
 2026-12-19,Muskegon,Jackson Northwest,,
 2026-12-19,Muskegon Heights Academy,Muskegon Orchard View,,
 2026-12-19,Novi,Ann Arbor Skyline,,
@@ -2503,7 +2504,6 @@ date,home,away,home_score,away_score
 2026-12-27,Redford Union,Clinton Township Chippewa Valley,,
 2026-12-27,River Rouge,Macomb L'Anse Creuse North,,
 2026-12-27,Romulus Summit Academy North,Cincinnati Western Hills (OH),,
-2026-12-27,Romulus Summit Academy North,Lansing Waverly,,
 2026-12-27,Walled Lake Western,Grosse Ile,,
 2026-12-28,Ada Forest Hills Eastern,Allendale,,
 2026-12-28,Adrian Lenawee Christian,Napoleon,,
@@ -2557,7 +2557,6 @@ date,home,away,home_score,away_score
 2026-12-28,Pontiac,Imlay City,,
 2026-12-28,Reading,Pittsford,,
 2026-12-28,Romeo,Troy,,
-2026-12-28,Romulus Summit Academy North,Roseville,,
 2026-12-28,Saginaw United,To Be Determined,,
 2026-12-28,Salem,South Lyon East,,
 2026-12-28,Sandusky (OH),Clinton Township Clintondale,,
@@ -5000,7 +4999,6 @@ date,home,away,home_score,away_score
 2027-01-23,Pontiac,Detroit Jalen Rose Leadership Academy,,
 2027-01-23,Pontiac,Macomb L'Anse Creuse North,,
 2027-01-23,Pontiac Notre Dame Prep,Dearborn Heights Robichaud,,
-2027-01-23,Romulus Summit Academy North,Harrison Township L'Anse Creuse,,
 2027-01-23,Sault Ste Marie,Escanaba,,
 2027-01-23,Toledo Bowsher (OH),Muskegon Heights Academy,,
 2027-01-23,Toledo Central Catholic (OH),Liberty Center (OH),,
@@ -7319,6 +7317,7 @@ date,home,away,home_score,away_score
 2027-02-13,Mackinac Island,To Be Determined,,
 2027-02-13,Madison Heights Bishop Foley,To Be Determined,,
 2027-02-13,Monroe,To Be Determined,,
+2027-02-13,North Farmington,Warren Lincoln,,
 2027-02-13,Petoskey,Detroit Lincoln-King,,
 2027-02-13,River Rouge,Pontiac,,
 2027-02-13,St Clair Shores South Lake,Arts & Technology Academy of Pontiac,,
