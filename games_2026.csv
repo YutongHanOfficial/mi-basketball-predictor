@@ -1868,7 +1868,7 @@ date,home,away,home_score,away_score
 2026-12-17,Canton Prep,Westland Universal Learning Academy,69,63
 2026-12-17,Carney-Nadeau,Goodman-Pembine (WI),83,53
 2026-12-17,Charlotte,Lansing Catholic,87,84
-2026-12-17,Clinton Township Chippewa Valley,Detroit University Prep Science & Math,52,61
+2026-12-17,Clinton Township Chippewa Valley,Detroit University Prep,52,61
 2026-12-17,Coldwater,Jackson Northwest,52,68
 2026-12-17,Coleman,St Charles,54,55
 2026-12-17,Concord,Reading,72,23
@@ -2042,7 +2042,7 @@ date,home,away,home_score,away_score
 2026-12-18,Detroit Catholic Central,Bloomfield Hills Brother Rice,72,68
 2026-12-18,Detroit Leadership Academy,Melvindale Academy for Business & Tech,56,17
 2026-12-18,Detroit U of D Jesuit,Toledo St Francis De Sales (OH),,
-2026-12-18,Dryden,Genesee Christian,,
+2026-12-18,Dryden,Genesee Christian,48,50
 2026-12-18,Eben Junction Superior Central,Newberry,56,71
 2026-12-18,Elk Rapids,Cheboygan,61,55
 2026-12-18,Farmington,Livonia Churchill,69,47
@@ -2171,66 +2171,68 @@ date,home,away,home_score,away_score
 2026-12-18,Wyoming Tri-unity Christian,Grandville Calvin Christian,40,56
 2026-12-18,Ypsilanti Community,Adrian,55,38
 2026-12-18,Ypsilanti Lincoln,Tecumseh,77,51
-2026-12-19,Adrian Lenawee Christian,Royal Oak Shrine Catholic,,
-2026-12-19,Auburn Hills Avondale,Hudsonville,,
+2026-12-19,Adrian Lenawee Christian,Royal Oak Shrine Catholic,55,30
+2026-12-19,Allen Park Inter-City Baptist,Center Line,58,54
+2026-12-19,Auburn Hills Avondale,Hudsonville,42,58
 2026-12-19,Battle Creek Pennfield,Sturgis,,
 2026-12-19,Benton Harbor,South Bend Riley (IN),,
 2026-12-19,Birmingham Groves,St Clair Shores South Lake,,
 2026-12-19,Brighton,Byron Center,,
 2026-12-19,Brighton Livingston Christian,To Be Determined,,
-2026-12-19,Caledonia,Utica Ford,,
+2026-12-19,Caledonia,Utica Ford,67,60
 2026-12-19,Cassopolis,Gary Lighthouse (IN),53,61
-2026-12-19,Cedarville,Lake Leelanau St Mary,,
+2026-12-19,Cedarville,Lake Leelanau St Mary,42,32
 2026-12-19,Defiance (OH),Findlay (OH),,
-2026-12-19,Detroit Central,Redford Union,,
-2026-12-19,Detroit Martin Luther King,Belleville,,
-2026-12-19,Detroit Pershing,Berrien Springs,,
+2026-12-19,Detroit Central,Redford Union,64,33
+2026-12-19,Detroit Martin Luther King,Belleville,38,58
+2026-12-19,Detroit Pershing,Berrien Springs,60,62
 2026-12-19,Detroit U of D Jesuit,Detroit University Prep,,
 2026-12-19,Detroit University Prep,Arts & Technology Academy of Pontiac,,
 2026-12-19,Detroit Voyageur College Prep,International Academy of Flint,,
 2026-12-19,Detroit Western,Walled Lake Northern,,
 2026-12-19,East Kentwood,Detroit Country Day,,
-2026-12-19,Ecorse,Inkster American International Academy,,
+2026-12-19,Ecorse,Inkster American International Academy,67,45
 2026-12-19,Ferndale,Warren Fitzgerald,,
 2026-12-19,Flint Beecher,Bridgeport,,
 2026-12-19,Flint Hamady,Ann Arbor Greenhills,,
 2026-12-19,Flint Southwestern,Baldwin,,
 2026-12-19,Fruitport,Portage Northern,,
 2026-12-19,Grand Rapids Christian,Lake Odessa Lakewood,,
-2026-12-19,Grand Rapids Northview,Roseville,,
-2026-12-19,Grosse Pointe South,Detroit Edison,,
+2026-12-19,Grand Rapids Northview,Roseville,51,53
+2026-12-19,Grosse Pointe South,Detroit Edison,57,59
 2026-12-19,Hamtramck,Warren Lincoln,,
-2026-12-19,Harper Woods,Springport,,
+2026-12-19,Harper Woods,Springport,38,0
 2026-12-19,Holland Springfield (OH),Sylvania Northview (OH),,
 2026-12-19,Holland West Ottawa,Romulus Summit Academy North,,
-2026-12-19,Ida,Monroe St Mary Catholic Central,,
+2026-12-19,Ida,Monroe St Mary Catholic Central,52,38
 2026-12-19,Kalamazoo Central,International Academy of Flint,,
 2026-12-19,Kalamazoo Loy Norrix,To Be Determined,,
-2026-12-19,Kalamazoo Phoenix,Detroit Mumford,,
-2026-12-19,Lansing Waverly,Detroit Voyageur College Prep,,
-2026-12-19,Milan,Temperance Bedford,,
-2026-12-19,Mount Pleasant,Shepherd,,
+2026-12-19,Kalamazoo Phoenix,Detroit Mumford,83,59
+2026-12-19,Lansing Waverly,Detroit Voyageur College Prep,86,77
+2026-12-19,Milan,Temperance Bedford,27,55
+2026-12-19,Mount Pleasant,Shepherd,47,56
 2026-12-19,Munising Baptist,Beaver Island,,
 2026-12-19,Muskegon,Jackson Alternative School,,
-2026-12-19,Muskegon,Jackson Northwest,,
-2026-12-19,Muskegon Heights Academy,Muskegon Orchard View,,
-2026-12-19,Novi,Ann Arbor Skyline,,
+2026-12-19,Muskegon,Jackson Northwest,71,76
+2026-12-19,Muskegon Heights Academy,Muskegon Orchard View,57,60
+2026-12-19,Novi,Ann Arbor Skyline,50,54
 2026-12-19,Otsego,To Be Determined,,
 2026-12-19,Parma Western,Battle Creek Lakeview,,
 2026-12-19,Plymouth,Lansing Everett,,
 2026-12-19,Plymouth Christian Academy,Pontiac Notre Dame Prep,50,61
 2026-12-19,Pontiac,Orchard Lake St Mary's,,
-2026-12-19,Potterville,Pellston,,
-2026-12-19,Rockford,Grand Rapids Catholic Central,,
+2026-12-19,Portage Central,New Prairie (IN),71,68
+2026-12-19,Potterville,Pellston,71,32
+2026-12-19,Rockford,Grand Rapids Catholic Central,72,43
 2026-12-19,St Joseph,South Bend Adams (IN),52,67
 2026-12-19,Taylor Trillium Academy,Royal Oak,,
 2026-12-19,Toledo Emmanuel Christian (OH),Oregon Cardinal Stritch (OH),,
-2026-12-19,Traverse City Central,Dearborn,,
+2026-12-19,Traverse City Central,Dearborn,73,80
 2026-12-19,Warren De La Salle Collegiate,Macomb L'Anse Creuse North,,
-2026-12-19,West Bloomfield,Redford Thurston,,
-2026-12-19,Wyandotte Roosevelt,Dearborn Fordson,,
+2026-12-19,West Bloomfield,Redford Thurston,50,61
+2026-12-19,Wyandotte Roosevelt,Dearborn Fordson,54,46
 2026-12-19,Wyoming,Detroit University Prep,,
-2026-12-19,Ypsilanti Community,Westland John Glenn,,
+2026-12-19,Ypsilanti Community,Westland John Glenn,40,52
 2026-12-20,Center Line Prep Academy,Birmingham Seaholm,,
 2026-12-20,Detroit Renaissance,River Rouge,,
 2026-12-20,Detroit University Prep Science & Math,Lincoln Park,,
@@ -2439,6 +2441,7 @@ date,home,away,home_score,away_score
 2026-12-23,Belding,To Be Determined,,
 2026-12-23,Caro,Mesick,,
 2026-12-23,Davison,Yale,,
+2026-12-23,Detroit Cody,Bridgeport,,
 2026-12-23,Detroit Cody,New Haven,,
 2026-12-23,Detroit Northwestern,Detroit Denby,,
 2026-12-23,Detroit University Prep Art & Design,Bridgeport,,
