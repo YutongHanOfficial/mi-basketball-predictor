@@ -1174,7 +1174,7 @@ date,home,away,home_score,away_score
 2026-12-11,Allegan,Fennville,54,55
 2026-12-11,Allen Park Inter-City Baptist,Dearborn Heights Crestwood,85,79
 2026-12-11,Alpena,Cheboygan,74,63
-2026-12-11,Ann Arbor Christian School,Novi Christian Academy,,
+2026-12-11,Ann Arbor Christian School,Novi Christian Academy,50,39
 2026-12-11,Ann Arbor Father Gabriel Richard,Milan,48,24
 2026-12-11,Ann Arbor Greenhills,Madison Heights Bishop Foley,40,34
 2026-12-11,Ann Arbor Huron,Dexter,46,39
@@ -1998,14 +1998,14 @@ date,home,away,home_score,away_score
 2026-12-18,Athens Factoryville Christian,Kalamazoo Path of Life,,
 2026-12-18,Au Gres-Sims,Mio,23,59
 2026-12-18,Auburn Hills Oakland Christian,Bloomfield Hills Roeper,78,16
-2026-12-18,Bad Axe,Marlette,,
+2026-12-18,Bad Axe,Marlette,49,36
 2026-12-18,Baldwin,Mason County Eastern,71,64
 2026-12-18,Bath,Perry,68,54
 2026-12-18,Battle Creek Central,Portage Northern,59,68
 2026-12-18,Battle Creek Lakeview,Portage Central,43,53
 2026-12-18,Bay City Academy,Kinde North Huron,62,51
 2026-12-18,Bay City Central,Saginaw Heritage,33,67
-2026-12-18,Bay City Western,Midland,,
+2026-12-18,Bay City Western,Midland,76,73
 2026-12-18,Beal City,Manton,63,45
 2026-12-18,Bear Lake,Grand Traverse Academy,54,41
 2026-12-18,Belding,Allendale,13,72
@@ -2156,7 +2156,7 @@ date,home,away,home_score,away_score
 2026-12-18,Toledo St John's Jesuit (OH),Warren De La Salle Collegiate,,
 2026-12-18,Traverse City Central,Alpena,65,52
 2026-12-18,Traverse City Christian,Lake City,57,26
-2026-12-18,Traverse City West,Dearborn,,
+2026-12-18,Traverse City West,Dearborn,43,69
 2026-12-18,Ubly,Sandusky,44,69
 2026-12-18,Utica,Troy,45,42
 2026-12-18,Vandercook Lake,Michigan Center,52,73
@@ -2174,9 +2174,9 @@ date,home,away,home_score,away_score
 2026-12-19,Adrian Lenawee Christian,Royal Oak Shrine Catholic,55,30
 2026-12-19,Allen Park Inter-City Baptist,Center Line,58,54
 2026-12-19,Auburn Hills Avondale,Hudsonville,42,58
-2026-12-19,Battle Creek Pennfield,Sturgis,,
-2026-12-19,Benton Harbor,South Bend Riley (IN),,
-2026-12-19,Birmingham Groves,St Clair Shores South Lake,,
+2026-12-19,Battle Creek Pennfield,Sturgis,53,40
+2026-12-19,Benton Harbor,South Bend Riley (IN),34,46
+2026-12-19,Birmingham Groves,St Clair Shores South Lake,70,68
 2026-12-19,Brighton,Byron Center,,
 2026-12-19,Brighton Livingston Christian,To Be Determined,,
 2026-12-19,Caledonia,Utica Ford,67,60
@@ -2187,25 +2187,25 @@ date,home,away,home_score,away_score
 2026-12-19,Detroit Martin Luther King,Belleville,38,58
 2026-12-19,Detroit Pershing,Berrien Springs,60,62
 2026-12-19,Detroit U of D Jesuit,Detroit University Prep,,
-2026-12-19,Detroit University Prep,Arts & Technology Academy of Pontiac,,
+2026-12-19,Detroit University Prep,Arts & Technology Academy of Pontiac,56,51
 2026-12-19,Detroit Voyageur College Prep,International Academy of Flint,,
-2026-12-19,Detroit Western,Walled Lake Northern,,
-2026-12-19,East Kentwood,Detroit Country Day,,
+2026-12-19,Detroit Western,Walled Lake Northern,66,44
+2026-12-19,East Kentwood,Detroit Country Day,67,49
 2026-12-19,Ecorse,Inkster American International Academy,67,45
 2026-12-19,Ferndale,Warren Fitzgerald,,
 2026-12-19,Flint Beecher,Bridgeport,,
-2026-12-19,Flint Hamady,Ann Arbor Greenhills,,
-2026-12-19,Flint Southwestern,Baldwin,,
+2026-12-19,Flint Hamady,Ann Arbor Greenhills,63,25
+2026-12-19,Flint Southwestern,Baldwin,70,65
 2026-12-19,Fruitport,Portage Northern,,
-2026-12-19,Grand Rapids Christian,Lake Odessa Lakewood,,
+2026-12-19,Grand Rapids Christian,Lake Odessa Lakewood,69,31
 2026-12-19,Grand Rapids Northview,Roseville,51,53
 2026-12-19,Grosse Pointe South,Detroit Edison,57,59
 2026-12-19,Hamtramck,Warren Lincoln,,
-2026-12-19,Harper Woods,Springport,38,0
+2026-12-19,Harper Woods,Springport,38,52
 2026-12-19,Holland Springfield (OH),Sylvania Northview (OH),,
-2026-12-19,Holland West Ottawa,Romulus Summit Academy North,,
+2026-12-19,Holland West Ottawa,Romulus Summit Academy North,73,44
 2026-12-19,Ida,Monroe St Mary Catholic Central,52,38
-2026-12-19,Kalamazoo Central,International Academy of Flint,,
+2026-12-19,Kalamazoo Central,International Academy of Flint,64,56
 2026-12-19,Kalamazoo Loy Norrix,To Be Determined,,
 2026-12-19,Kalamazoo Phoenix,Detroit Mumford,83,59
 2026-12-19,Lansing Waverly,Detroit Voyageur College Prep,86,77
@@ -2218,7 +2218,7 @@ date,home,away,home_score,away_score
 2026-12-19,Novi,Ann Arbor Skyline,50,54
 2026-12-19,Otsego,To Be Determined,,
 2026-12-19,Parma Western,Battle Creek Lakeview,,
-2026-12-19,Plymouth,Lansing Everett,,
+2026-12-19,Plymouth,Lansing Everett,61,47
 2026-12-19,Plymouth Christian Academy,Pontiac Notre Dame Prep,50,61
 2026-12-19,Pontiac,Orchard Lake St Mary's,,
 2026-12-19,Portage Central,New Prairie (IN),71,68
