@@ -2217,7 +2217,7 @@ date,home,away,home_score,away_score
 2026-12-19,Muskegon Heights Academy,Muskegon Orchard View,57,60
 2026-12-19,Novi,Ann Arbor Skyline,50,54
 2026-12-19,Otsego,To Be Determined,,
-2026-12-19,Parma Western,Battle Creek Lakeview,,
+2026-12-19,Parma Western,Battle Creek Lakeview,54,49
 2026-12-19,Plymouth,Lansing Everett,61,47
 2026-12-19,Plymouth Christian Academy,Pontiac Notre Dame Prep,50,61
 2026-12-19,Pontiac,Orchard Lake St Mary's,56,68
@@ -2235,15 +2235,14 @@ date,home,away,home_score,away_score
 2026-12-19,Ypsilanti Community,Westland John Glenn,40,52
 2026-12-20,Center Line Prep Academy,Birmingham Seaholm,,
 2026-12-20,Detroit Renaissance,River Rouge,91,78
-2026-12-20,Detroit University Prep Science & Math,Lincoln Park,,
 2026-12-20,Eastpointe,Waterford Mott,29,64
-2026-12-20,Goodrich,Saginaw,,
+2026-12-20,Goodrich,Saginaw,79,48
 2026-12-20,Grosse Ile,Carrollton,69,52
-2026-12-20,Grosse Pointe North,Hazel Park,,
+2026-12-20,Grosse Pointe North,Hazel Park,54,49
 2026-12-20,Kalamazoo Phoenix,Lincoln Park,56,48
 2026-12-20,North Farmington,East Lansing,64,57
 2026-12-20,Pontiac Academy for Excellence,Grosse Pointe Woods University Liggett,,
-2026-12-20,Saginaw Heritage,Clarkston,,
+2026-12-20,Saginaw Heritage,Clarkston,47,63
 2026-12-20,Salem,Rochester Hills Stoney Creek,48,63
 2026-12-21,Ada Forest Hills Eastern,Montague,,
 2026-12-21,Akron-Fairgrove,Carsonville-Port Sanilac,,
@@ -2253,6 +2252,7 @@ date,home,away,home_score,away_score
 2026-12-21,Battle Creek Pennfield,Portland,,
 2026-12-21,Bessemer,Ontonagon,,
 2026-12-21,Blissfield,Ottawa Lake Whiteford,,
+2026-12-21,Bloomfield Hills,Macomb Dakota,,
 2026-12-21,Brown City,Montrose,,
 2026-12-21,Cadillac,Reed City,,
 2026-12-21,Caledonia,East Grand Rapids,,
@@ -2300,7 +2300,6 @@ date,home,away,home_score,away_score
 2026-12-21,Leslie,Onsted,,
 2026-12-21,Livonia Stevenson,Plymouth,,
 2026-12-21,Lutheran Westland,Dearborn Heights Annapolis,,
-2026-12-21,Macomb Dakota,Bloomfield Hills,,
 2026-12-21,Madison Heights Madison,Madison Heights Lamphere,,
 2026-12-21,Marine City Cardinal Mooney,St Clair,,
 2026-12-21,Marinette (WI),Waupaca (WI),,
@@ -2334,6 +2333,7 @@ date,home,away,home_score,away_score
 2026-12-21,Tecumseh,Monroe Jefferson,,
 2026-12-21,Troy Athens,Hartland,,
 2026-12-21,Union City,Climax-Scotts,,
+2026-12-21,Utica Eisenhower,To Be Determined,,
 2026-12-21,Vassar,Genesee Christian,,
 2026-12-21,Vicksburg,Richland Gull Lake,,
 2026-12-21,Warren Lincoln,Chelsea,,
@@ -2384,7 +2384,6 @@ date,home,away,home_score,away_score
 2026-12-22,Flint Hamady,To Be Determined,,
 2026-12-22,Flint Powers Catholic,Linden,,
 2026-12-22,Flushing,To Be Determined,,
-2026-12-22,Frankfort,To Be Determined,,
 2026-12-22,Freeland,Bay City Western,,
 2026-12-22,Grand Haven,Traverse City West,,
 2026-12-22,Grand Rapids Covenant Christian,Hudsonville Unity Christian,,
@@ -2487,6 +2486,7 @@ date,home,away,home_score,away_score
 2026-12-28,Battle Creek Central,Battle Creek Pennfield,,
 2026-12-28,Battle Creek St Philip,Eaton Rapids,,
 2026-12-28,Bloomfield Hills Brother Rice,Rockford,,
+2026-12-28,Brooklyn Columbia Central,Stockbridge,,
 2026-12-28,Burton Bentley,Dearborn Henry Ford Academy,,
 2026-12-28,Canton,Livonia Stevenson,,
 2026-12-28,Carney-Nadeau,To Be Determined,,
@@ -3532,6 +3532,7 @@ date,home,away,home_score,away_score
 2027-01-11,North Branch,Swartz Creek,,
 2027-01-11,Norway,Felch North Dickinson,,
 2027-01-11,Okemos,Mason,,
+2027-01-11,Onekama,Muskegon Catholic Central,,
 2027-01-11,Ontonagon,Lake Linden-Hubbell,,
 2027-01-11,Ottawa Lake Whiteford,Jackson Prep,,
 2027-01-11,Oxford,Sterling Heights Stevenson,,
@@ -3998,7 +3999,6 @@ date,home,away,home_score,away_score
 2027-01-15,Cass City,Millington,,
 2027-01-15,Central Montcalm,Morley Stanwood,,
 2027-01-15,Centreville,Hartford,,
-2027-01-15,Charlotte,Portland,,
 2027-01-15,Chesaning,Durand,,
 2027-01-15,Chesterfield Austin Catholic,Waterford Our Lady of the Lakes,,
 2027-01-15,Clare,Gladwin,,
@@ -4155,6 +4155,7 @@ date,home,away,home_score,away_score
 2027-01-15,Plymouth,Howell,,
 2027-01-15,Pontiac,Troy Athens,,
 2027-01-15,Portage Northern,Portage Central,,
+2027-01-15,Portland,Charlotte,,
 2027-01-15,Portland St Patrick,Saranac,,
 2027-01-15,Redford Union,Dearborn Heights Robichaud,,
 2027-01-15,Richland Gull Lake,Mattawan,,
