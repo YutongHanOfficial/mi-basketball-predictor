@@ -1992,7 +1992,7 @@ date,home,away,home_score,away_score
 2026-12-18,Almont,Deckerville,75,13
 2026-12-18,Ann Arbor Christ the King,Lapeer Faith Home School,,
 2026-12-18,Ann Arbor Huron,International Academy of Flint,65,45
-2026-12-18,Ann Arbor Pioneer,Dexter,,
+2026-12-18,Ann Arbor Pioneer,Dexter,59,40
 2026-12-18,Armada,New Haven,53,58
 2026-12-18,Arts & Technology Academy of Pontiac,Redford Westfield Prep,56,37
 2026-12-18,Athens Factoryville Christian,Kalamazoo Path of Life,,
@@ -2153,7 +2153,7 @@ date,home,away,home_score,away_score
 2026-12-18,Sterling Heights Parkway Christian,Lutheran Westland,60,61
 2026-12-18,Tawas,Whittemore-Prescott,67,48
 2026-12-18,Toledo Central Catholic (OH),Orchard Lake St Mary's,,
-2026-12-18,Toledo St John's Jesuit (OH),Warren De La Salle Collegiate,,
+2026-12-18,Toledo St John's Jesuit (OH),Warren De La Salle Collegiate,55,51
 2026-12-18,Traverse City Central,Alpena,65,52
 2026-12-18,Traverse City Christian,Lake City,57,26
 2026-12-18,Traverse City West,Dearborn,43,69
@@ -2192,7 +2192,7 @@ date,home,away,home_score,away_score
 2026-12-19,Detroit Western,Walled Lake Northern,66,44
 2026-12-19,East Kentwood,Detroit Country Day,67,49
 2026-12-19,Ecorse,Inkster American International Academy,67,45
-2026-12-19,Ferndale,Warren Fitzgerald,,
+2026-12-19,Ferndale,Warren Fitzgerald,54,35
 2026-12-19,Flint Beecher,Bridgeport,75,85
 2026-12-19,Flint Hamady,Ann Arbor Greenhills,63,25
 2026-12-19,Flint Southwestern,Baldwin,70,65
@@ -2228,22 +2228,23 @@ date,home,away,home_score,away_score
 2026-12-19,Taylor Trillium Academy,Royal Oak,43,72
 2026-12-19,Toledo Emmanuel Christian (OH),Oregon Cardinal Stritch (OH),,
 2026-12-19,Traverse City Central,Dearborn,73,80
-2026-12-19,Warren De La Salle Collegiate,Macomb L'Anse Creuse North,,
+2026-12-19,Warren De La Salle Collegiate,Macomb L'Anse Creuse North,66,57
 2026-12-19,West Bloomfield,Redford Thurston,50,61
 2026-12-19,Wyandotte Roosevelt,Dearborn Fordson,54,46
 2026-12-19,Wyoming,Detroit University Prep,,
 2026-12-19,Ypsilanti Community,Westland John Glenn,40,52
 2026-12-20,Center Line Prep Academy,Birmingham Seaholm,,
-2026-12-20,Detroit Renaissance,River Rouge,,
+2026-12-20,Detroit Renaissance,River Rouge,91,78
 2026-12-20,Detroit University Prep Science & Math,Lincoln Park,,
 2026-12-20,Eastpointe,Waterford Mott,29,64
 2026-12-20,Goodrich,Saginaw,,
-2026-12-20,Grosse Ile,Carrollton,,
+2026-12-20,Grosse Ile,Carrollton,69,52
 2026-12-20,Grosse Pointe North,Hazel Park,,
-2026-12-20,North Farmington,East Lansing,,
+2026-12-20,Kalamazoo Phoenix,Lincoln Park,56,48
+2026-12-20,North Farmington,East Lansing,64,57
 2026-12-20,Pontiac Academy for Excellence,Grosse Pointe Woods University Liggett,,
 2026-12-20,Saginaw Heritage,Clarkston,,
-2026-12-20,Salem,Rochester Hills Stoney Creek,,
+2026-12-20,Salem,Rochester Hills Stoney Creek,48,63
 2026-12-21,Ada Forest Hills Eastern,Montague,,
 2026-12-21,Akron-Fairgrove,Carsonville-Port Sanilac,,
 2026-12-21,Alcona,Atlanta,,
@@ -2283,7 +2284,7 @@ date,home,away,home_score,away_score
 2026-12-21,Fremont,Coopersville,,
 2026-12-21,Fruitport,Okemos,,
 2026-12-21,Gaylord St Mary,Bay City All Saints,,
-2026-12-21,Grand Blanc,Detroit Country Day,,
+2026-12-21,Grand Blanc,To Be Determined,,
 2026-12-21,Grand Rapids NorthPointe Christian,Grand Rapids Forest Hills Northern,,
 2026-12-21,Grand Rapids West Catholic,Muskegon Reeths-Puffer,,
 2026-12-21,Hastings,Ionia,,
@@ -2420,7 +2421,6 @@ date,home,away,home_score,away_score
 2026-12-22,Niles,Mishawaka (IN),,
 2026-12-22,North Farmington,Benton Harbor,,
 2026-12-22,Orchard Lake St Mary's,Warren De La Salle Collegiate,,
-2026-12-22,Ottawa Lake Whiteford,To Be Determined,,
 2026-12-22,Peck,To Be Determined,,
 2026-12-22,Pontiac,Gary 21st Century Academy (IN),,
 2026-12-22,Rochester,Brighton,,
@@ -2563,7 +2563,7 @@ date,home,away,home_score,away_score
 2026-12-29,Fruitport,Whitehall,,
 2026-12-29,Fulton,Ithaca,,
 2026-12-29,Grand Haven,Holland Christian,,
-2026-12-29,Grand Haven,"Petoskey, Spring Lake, Holland, Holland Christian, Muskegon Heights Academy",,
+2026-12-29,Grand Haven,"Holland, Muskegon Heights Academy, Petoskey, Spring Lake, Holland Christian",,
 2026-12-29,Grand Rapids Covenant Christian,Muskegon Reeths-Puffer,,
 2026-12-29,Grand Rapids Kenowa Hills,Paw Paw,,
 2026-12-29,Grand Rapids Wellspring Prep,Walker West Michigan Academy of Environmental Science,,
