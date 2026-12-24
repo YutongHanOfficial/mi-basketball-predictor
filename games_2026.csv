@@ -2062,7 +2062,7 @@ date,home,away,home_score,away_score
 2026-12-18,Grand Rapids Christian,Grand Rapids Northview,60,54
 2026-12-18,Grand Rapids NorthPointe Christian,Muskegon Reeths-Puffer,61,48
 2026-12-18,Grand Rapids Sacred Heart,Fruitport Calvary Christian,41,25
-2026-12-18,Grand Rapids West Michigan Aviation Academy,Central Montcalm,,
+2026-12-18,Grand Rapids West Michigan Aviation Academy,Central Montcalm,64,48
 2026-12-18,Grant,Reed City,49,32
 2026-12-18,Grayling,Harbor Springs,70,31
 2026-12-18,Grosse Ile,Milan,68,21
@@ -2434,25 +2434,26 @@ date,home,away,home_score,away_score
 2026-12-22,Wauseon (OH),Sylvania Northview (OH),,
 2026-12-23,Baldwin,To Be Determined,,
 2026-12-23,Belding,To Be Determined,,
-2026-12-23,Caro,Mesick,,
+2026-12-23,Caro,Mesick,68,52
 2026-12-23,Davison,Yale,,
 2026-12-23,Detroit Cody,Bridgeport,,
-2026-12-23,Detroit Cody,New Haven,,
+2026-12-23,Detroit Cody,New Haven,53,55
 2026-12-23,Detroit Northwestern,Detroit Denby,,
-2026-12-23,Detroit University Prep Art & Design,Bridgeport,,
+2026-12-23,Detroit Osborn,Warren Michigan Math & Science,49,41
+2026-12-23,Detroit University Prep Art & Design,Bridgeport,63,58
 2026-12-23,Grand Rapids NorthPointe Christian,Grand Rapids Forest Hills Central,,
-2026-12-23,Hopkins,Allegan,,
+2026-12-23,Hopkins,Allegan,73,57
 2026-12-23,Jenison,Grand Rapids West Catholic,52,40
-2026-12-23,Lake Leelanau St Mary,Gaylord St Mary,,
+2026-12-23,Lake Leelanau St Mary,Gaylord St Mary,33,47
 2026-12-23,Manchester HS (VA),To Be Determined,,
-2026-12-23,Manistee,Howard City Tri County,,
-2026-12-23,Monroe,Dearborn Fordson,,
+2026-12-23,Manistee,Howard City Tri County,54,58
+2026-12-23,Monroe,Dearborn Fordson,55,52
 2026-12-23,Morley Stanwood,Blanchard Montabella,25,63
 2026-12-23,Morley Stanwood,To Be Determined,,
 2026-12-23,Mount Clemens,St Clair Shores Lake Shore,,
-2026-12-23,Muskegon Mona Shores,Grand Rapids Forest Hills Northern,,
-2026-12-23,Muskegon Reeths-Puffer,Grand Rapids Union,,
-2026-12-23,North Muskegon,Montague,,
+2026-12-23,Muskegon Mona Shores,Grand Rapids Forest Hills Northern,62,60
+2026-12-23,Muskegon Reeths-Puffer,Grand Rapids Union,52,50
+2026-12-23,North Muskegon,Montague,59,48
 2026-12-23,Redford Union,Columbus South (OH),,
 2026-12-23,Zeeland West,Coopersville,,
 2026-12-26,Benton Harbor,Bridgeport,,
@@ -2469,6 +2470,7 @@ date,home,away,home_score,away_score
 2026-12-27,Detroit Cody,Walled Lake Central,,
 2026-12-27,Detroit Denby,Eastpointe,,
 2026-12-27,Detroit Douglass,Bloomfield Hills Cranbrook Kingswood,,
+2026-12-27,Detroit University Prep Art & Design,Dearborn Heights Robichaud,,
 2026-12-27,Detroit Voyageur College Prep,Goodrich,,
 2026-12-27,Grand Rapids Northview,Jackson,,
 2026-12-27,Redford Thurston,Detroit Edison,,
@@ -2536,7 +2538,7 @@ date,home,away,home_score,away_score
 2026-12-28,Pontiac,Imlay City,,
 2026-12-28,Reading,Pittsford,,
 2026-12-28,Romeo,Troy,,
-2026-12-28,Romulus Summit Academy North,Roseville,,
+2026-12-28,Romulus Summit Academy North,To Be Determined,,
 2026-12-28,Saginaw United,To Be Determined,,
 2026-12-28,Salem,South Lyon East,,
 2026-12-28,Sandusky (OH),Clinton Township Clintondale,,
@@ -5614,7 +5616,7 @@ date,home,away,home_score,away_score
 2027-01-29,Lawton,Parchment,,
 2027-01-29,Lincoln Park,Brownstown Woodhaven,,
 2027-01-29,Linden,Flint Kearsley,,
-2027-01-29,Livonia Stevenson,Livonia Churchill,,
+2027-01-29,Livonia Churchill,Livonia Stevenson,,
 2027-01-29,Ludington,Muskegon Oakridge,,
 2027-01-29,Madison Heights Bishop Foley,Marine City Cardinal Mooney,,
 2027-01-29,Mancelona,Gaylord St Mary,,
