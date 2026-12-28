@@ -2450,20 +2450,21 @@ date,home,away,home_score,away_score
 2026-12-26,Kalamazoo Central,Detroit Western,80,68
 2026-12-27,Arts & Technology Academy of Pontiac,Grand Blanc,,
 2026-12-27,Auburn Hills Avondale,Warren Fitzgerald,,
-2026-12-27,Benton Harbor,Detroit Communication Media Arts,,
+2026-12-27,Benton Harbor,Detroit Communication Media Arts,77,35
 2026-12-27,Bridgeport,Wayne Memorial,,
-2026-12-27,Colon,Munising,,
-2026-12-27,Detroit Cass Tech,Chelsea,,
+2026-12-27,Colon,Munising,57,29
+2026-12-27,Detroit Cass Tech,Chelsea,69,67
 2026-12-27,Detroit Central,Bloomfield Hills,67,56
-2026-12-27,Detroit Cody,Walled Lake Central,,
+2026-12-27,Detroit Cody,Walled Lake Central,30,58
 2026-12-27,Detroit Denby,Eastpointe,,
 2026-12-27,Detroit Douglass,Bloomfield Hills Cranbrook Kingswood,69,49
-2026-12-27,Detroit University Prep Art & Design,Dearborn Heights Robichaud,,
+2026-12-27,Detroit Martin Luther King,Saginaw United,62,65
+2026-12-27,Detroit University Prep Art & Design,Dearborn Heights Robichaud,77,56
 2026-12-27,Detroit Voyageur College Prep,Goodrich,50,76
 2026-12-27,Grand Rapids Northview,Jackson,,
-2026-12-27,Redford Thurston,Detroit Edison,,
-2026-12-27,Redford Union,Clinton Township Chippewa Valley,,
-2026-12-27,River Rouge,Orchard Lake St Mary's,,
+2026-12-27,Redford Thurston,Detroit Edison,56,49
+2026-12-27,Redford Union,Clinton Township Chippewa Valley,47,58
+2026-12-27,River Rouge,Orchard Lake St Mary's,61,50
 2026-12-27,Romulus Summit Academy North,Cincinnati Western Hills (OH),,
 2026-12-27,Walled Lake Western,Grosse Ile,62,50
 2026-12-27,Warren Cousino,Detroit University Prep,37,68
@@ -2649,7 +2650,7 @@ date,home,away,home_score,away_score
 2026-12-30,Mason County Central,Hart,,
 2026-12-30,Monroe St Mary Catholic Central,Petersburg Summerfield,,
 2026-12-30,Muskegon Catholic Central,East Grand Rapids,,
-2026-12-30,Muskegon Heights Academy,Eau Claire,,
+2026-12-30,Muskegon Heights Academy,"Eau Claire, Bangor",,
 2026-12-30,Muskegon Reeths-Puffer,Grand Rapids Kenowa Hills,,
 2026-12-30,New Boston Huron,Riverview,,
 2026-12-30,Niagara HS (WI),Felch North Dickinson,,
