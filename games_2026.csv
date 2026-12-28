@@ -2448,10 +2448,11 @@ date,home,away,home_score,away_score
 2026-12-26,Benton Harbor,Bridgeport,65,68
 2026-12-26,Defiance Ayersville (OH),Sylvania Southview (OH),,
 2026-12-26,Kalamazoo Central,Detroit Western,80,68
+2026-12-26,Lapeer Faith Home School,To Be Determined,,
 2026-12-27,Arts & Technology Academy of Pontiac,Grand Blanc,,
-2026-12-27,Auburn Hills Avondale,Warren Fitzgerald,,
+2026-12-27,Auburn Hills Avondale,Warren Fitzgerald,47,49
 2026-12-27,Benton Harbor,Detroit Communication Media Arts,77,35
-2026-12-27,Bridgeport,Wayne Memorial,,
+2026-12-27,Bridgeport,Wayne Memorial,60,69
 2026-12-27,Colon,Munising,57,29
 2026-12-27,Detroit Cass Tech,Chelsea,69,67
 2026-12-27,Detroit Central,Bloomfield Hills,67,56
@@ -2534,6 +2535,7 @@ date,home,away,home_score,away_score
 2026-12-28,Sandusky (OH),Clinton Township Clintondale,,
 2026-12-28,Temperance Bedford,Sylvania Northview (OH),,
 2026-12-28,Waldron,Jonesville,,
+2026-12-28,Warren De La Salle Collegiate,East Lansing,,
 2026-12-29,Algonac,To Be Determined,,
 2026-12-29,Allen Park Cabrini,To Be Determined,,
 2026-12-29,Alpena,Boyne City,,
@@ -7402,6 +7404,7 @@ date,home,away,home_score,away_score
 2027-02-15,Muskegon Heights Academy,Fremont,,
 2027-02-15,New Baltimore Anchor Bay,Bloomfield Hills Cranbrook Kingswood,,
 2027-02-15,Pellston,Mackinaw City,,
+2027-02-15,Pentwater,Shelby,,
 2027-02-15,Pewamo-Westphalia,International Academy of Flint,,
 2027-02-15,Plainwell,Hopkins,,
 2027-02-15,Ravenna,Hart,,
@@ -7409,7 +7412,6 @@ date,home,away,home_score,away_score
 2027-02-15,Rudyard,Sault Ste Marie,,
 2027-02-15,Saginaw Nouvel Catholic Central,Sandusky,,
 2027-02-15,Saginaw Valley Lutheran,Fulton,,
-2027-02-15,Shelby,Pentwater,,
 2027-02-15,South Lyon East,Walled Lake Central,,
 2027-02-15,St Ignace,Harbor Springs Harbor Light Christian,,
 2027-02-15,Sturgis,Colon,,
@@ -7664,7 +7666,6 @@ date,home,away,home_score,away_score
 2027-02-17,Battle Creek St Philip,Battle Creek Calhoun Christian,,
 2027-02-17,Bellevue,Athens,,
 2027-02-17,Berkley,Walled Lake Central,,
-2027-02-17,Berkley,Walled Lake Western,,
 2027-02-17,Blanchard Montabella,To Be Determined,,
 2027-02-17,Breckenridge,To Be Determined,,
 2027-02-17,Camden-Frontier,Jackson Christian,,
