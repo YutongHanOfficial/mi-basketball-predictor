@@ -2203,8 +2203,8 @@ date,home,away,home_score,away_score
 2026-12-19,Holland West Ottawa,Romulus Summit Academy North,73,44
 2026-12-19,Ida,Monroe St Mary Catholic Central,52,38
 2026-12-19,Kalamazoo Central,International Academy of Flint,64,56
-2026-12-19,Kalamazoo Loy Norrix,To Be Determined,,
 2026-12-19,Kalamazoo Phoenix,Detroit Mumford,83,59
+2026-12-19,LaPorte (IN),To Be Determined,,
 2026-12-19,Lansing Waverly,Detroit Voyageur College Prep,86,77
 2026-12-19,Milan,Temperance Bedford,27,55
 2026-12-19,Mount Pleasant,Shepherd,47,56
@@ -2438,7 +2438,7 @@ date,home,away,home_score,away_score
 2026-12-23,Manistee,Howard City Tri County,54,58
 2026-12-23,Monroe,Dearborn Fordson,55,52
 2026-12-23,Morley Stanwood,Blanchard Montabella,25,63
-2026-12-23,Mount Clemens,St Clair Shores Lake Shore,,
+2026-12-23,Mount Clemens,St Clair Shores Lake Shore,50,59
 2026-12-23,Muskegon Mona Shores,Grand Rapids Forest Hills Northern,62,60
 2026-12-23,Muskegon Reeths-Puffer,Grand Rapids Union,52,50
 2026-12-23,North Muskegon,Montague,59,48
@@ -2511,12 +2511,11 @@ date,home,away,home_score,away_score
 2026-12-28,Marcellus,Galesburg-Augusta,40,71
 2026-12-28,Marine City,Madison Heights Madison,57,64
 2026-12-28,Marine City Cardinal Mooney,Algonac,57,43
-2026-12-28,Marine City Cardinal Mooney,To Be Determined,,
 2026-12-28,Marysville,Harrison Township L'Anse Creuse,64,28
 2026-12-28,Mendon,Coldwater Pansophia Academy,67,18
 2026-12-28,Michigan Center,Parma Western,46,48
 2026-12-28,Milford,Linden,60,36
-2026-12-28,Mount Clemens,Toledo Scott (OH),,
+2026-12-28,Mount Clemens,Toledo Scott (OH),47,57
 2026-12-28,Muskegon Heights Academy,Spring Lake,47,61
 2026-12-28,Niles Brandywine,Benton Harbor Countryside Academy,54,33
 2026-12-28,Northville,Trenton,56,43
@@ -2531,31 +2530,29 @@ date,home,away,home_score,away_score
 2026-12-28,Temperance Bedford,Sylvania Northview (OH),39,42
 2026-12-28,Waldron,Jonesville,23,57
 2026-12-28,Warren De La Salle Collegiate,East Lansing,61,49
-2026-12-29,Algonac,To Be Determined,,
-2026-12-29,Allen Park Cabrini,To Be Determined,,
 2026-12-29,Alpena,Boyne City,58,30
 2026-12-29,Battle Creek Harper Creek,Battle Creek Lakeview,,
 2026-12-29,Bloomfield Hills,Macomb L'Anse Creuse North,,
 2026-12-29,Bloomfield Hills Brother Rice,Detroit Edison,,
-2026-12-29,Boyne City,St Ignace,,
 2026-12-29,Byron Center,Portage Central,,
 2026-12-29,Carleton Airport,Dundee,,
-2026-12-29,Carney-Nadeau,Goodman-Pembine (WI),,
-2026-12-29,Center Line Prep Academy,Harper Woods Chandler Park,,
-2026-12-29,Cheboygan,Burt Lake Northern Michigan Christian,,
+2026-12-29,Carney-Nadeau,Goodman-Pembine (WI),72,61
+2026-12-29,Center Line Prep Academy,Harper Woods Chandler Park,47,79
+2026-12-29,Cheboygan,Burt Lake Northern Michigan Christian,65,39
 2026-12-29,Cincinnati Western Hills (OH),Lansing Eastern,,
 2026-12-29,Coldwater,Greenville,,
 2026-12-29,Comstock Park,Allendale,58,77
 2026-12-29,Concord,Williamston,61,50
-2026-12-29,Detroit Catholic Central,Hamtramck,,
+2026-12-29,Detroit Catholic Central,Hamtramck,71,55
 2026-12-29,Detroit Douglass,River Rouge,,
 2026-12-29,Detroit Henry Ford,Detroit Community,,
-2026-12-29,Detroit Lincoln-King,Troy Athens,,
-2026-12-29,Flat Rock,Livonia Churchill,,
-2026-12-29,Flint Carman-Ainsworth,Chelsea,,
-2026-12-29,Fruitport,Whitehall,,
+2026-12-29,Detroit Lincoln-King,Troy Athens,48,57
+2026-12-29,Flat Rock,Livonia Churchill,67,48
+2026-12-29,Flint Carman-Ainsworth,Chelsea,69,60
+2026-12-29,Flint Kearsley,Waterford Kettering,37,63
+2026-12-29,Fruitport,Whitehall,76,34
 2026-12-29,Fulton,Ithaca,43,53
-2026-12-29,Gibraltar Carlson,Riverview,,
+2026-12-29,Gibraltar Carlson,Riverview,55,51
 2026-12-29,Grand Haven,Holland Christian,,
 2026-12-29,Grand Rapids Covenant Christian,Muskegon Reeths-Puffer,66,44
 2026-12-29,Grand Rapids Kenowa Hills,Paw Paw,63,46
@@ -2567,41 +2564,41 @@ date,home,away,home_score,away_score
 2026-12-29,Hart,Mason County Eastern,,
 2026-12-29,Hazel Park,Fraser,47,40
 2026-12-29,Hillsdale Academy,Jonesville,,
-2026-12-29,Hillsdale Will Carleton Academy,Reading,,
+2026-12-29,Hillsdale Will Carleton Academy,Reading,51,53
 2026-12-29,Holland Christian,Grand Rapids Catholic Central,30,56
 2026-12-29,Howard City Tri County,Sparta,,
-2026-12-29,Ida,Ypsilanti Arbor Prep,,
-2026-12-29,Ishpeming,Painesdale Jeffers,,
+2026-12-29,Ida,Ypsilanti Arbor Prep,51,42
+2026-12-29,Ishpeming,Painesdale Jeffers,65,40
 2026-12-29,Jackson,Jackson Northwest,,
 2026-12-29,Kentwood Grand River Prep,Kalamazoo Phoenix,,
 2026-12-29,Lapeer,Mt Morris,47,35
 2026-12-29,Linden,To Be Determined,,
-2026-12-29,Macomb Dakota,Saginaw United,,
-2026-12-29,Marine City Cardinal Mooney,To Be Determined,,
+2026-12-29,Macomb Dakota,Saginaw United,55,65
+2026-12-29,Marine City Cardinal Mooney,Allen Park Cabrini,66,52
 2026-12-29,Mendon,To Be Determined,,
-2026-12-29,Midland,Freeland,,
-2026-12-29,Midland Calvary Baptist,Breckenridge,,
+2026-12-29,Midland,Freeland,71,47
+2026-12-29,Midland Calvary Baptist,Breckenridge,46,56
 2026-12-29,Milan,Romulus,51,59
 2026-12-29,Milford,Hartland,,
-2026-12-29,Monroe Jefferson,Trenton,,
-2026-12-29,Mount Clemens,To Be Determined,,
-2026-12-29,Muskegon,Grand Rapids Northview,,
+2026-12-29,Monroe Jefferson,Trenton,50,49
+2026-12-29,Muskegon,Grand Rapids Northview,49,37
 2026-12-29,Muskegon Heights Academy,Muskegon Oakridge,,
 2026-12-29,New Boston Huron,Monroe,30,47
-2026-12-29,Onsted,Erie Mason,,
+2026-12-29,Onsted,Erie Mason,41,49
+2026-12-29,Pinckney,Stockbridge,46,60
 2026-12-29,Port Huron Northern,Dearborn Henry Ford Academy,,
+2026-12-29,Richmond,Algonac,53,45
+2026-12-29,Saline,Rochester,56,70
 2026-12-29,Spring Lake,Petoskey,46,49
 2026-12-29,St Clair Shores Lakeview,Port Huron,,
 2026-12-29,Tecumseh,Dearborn Edsel Ford,,
 2026-12-29,Three Rivers,Homer,54,63
 2026-12-29,Toledo St Francis De Sales (OH),Oregon Clay (OH),,
 2026-12-29,Utica Ford,Detroit Western,,
-2026-12-29,Walled Lake Northern,Milford,,
 2026-12-29,Warren Cousino,Warren Woods Tower,59,53
 2026-12-29,Warren Lincoln,Bloomfield Hills Cranbrook Kingswood,,
-2026-12-29,Waterford Kettering,To Be Determined,,
-2026-12-29,Wyoming Lee,Muskegon Orchard View,,
-2026-12-29,Yale,Sanford Meridian,,
+2026-12-29,Wyoming Lee,Muskegon Orchard View,60,53
+2026-12-29,Yale,Sanford Meridian,44,19
 2026-12-30,Adrian,Vicksburg,,
 2026-12-30,Alma,Bath,,
 2026-12-30,Ann Arbor Father Gabriel Richard,Livonia Franklin,,
@@ -2659,7 +2656,6 @@ date,home,away,home_score,away_score
 2026-12-30,Rochester Adams,Farmington,,
 2026-12-30,Romulus Summit Academy North,Detroit Renaissance,,
 2026-12-30,Roseville,Wayne Memorial,,
-2026-12-30,Saginaw Michigan Lutheran Seminary,Bay City All Saints,,
 2026-12-30,Saginaw Nouvel Catholic Central,Traverse City St Francis,,
 2026-12-30,South Haven,Berrien Springs,,
 2026-12-30,Toledo Central Catholic (OH),Findlay (OH),,
