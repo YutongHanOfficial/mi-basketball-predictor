@@ -2614,11 +2614,11 @@ date,home,away,home_score,away_score
 2026-12-30,Burton Bentley,Mount Clemens,30,57
 2026-12-30,Byron Center,Coldwater,50,38
 2026-12-30,Carrollton,Okemos,50,76
-2026-12-30,Cedar Springs,Sterling Heights Stevenson,,
+2026-12-30,Cedar Springs,Sterling Heights Stevenson,59,38
 2026-12-30,Central Montcalm,Ionia,29,61
 2026-12-30,Clarkston Everest Collegiate,Bloomfield Hills Cranbrook Kingswood,35,61
 2026-12-30,Clinton Township Chippewa Valley,Detroit Cass Tech,,
-2026-12-30,Clinton Township Clintondale,New Haven,,
+2026-12-30,Clinton Township Clintondale,New Haven,43,40
 2026-12-30,Coloma,Buchanan,45,36
 2026-12-30,Comstock,Lawton,40,57
 2026-12-30,Coopersville,Wyoming,58,46
@@ -2636,12 +2636,12 @@ date,home,away,home_score,away_score
 2026-12-30,Grosse Pointe South,Ypsilanti Lincoln,67,49
 2026-12-30,Holton,Walkerville,70,35
 2026-12-30,Iron Mountain,Ishpeming Westwood,54,48
-2026-12-30,Jackson Lumen Christi,Kalamazoo Hackett Catholic Prep,,
+2026-12-30,Jackson Lumen Christi,Kalamazoo Hackett Catholic Prep,86,34
 2026-12-30,Kentwood Grand River Prep,Walker West Michigan Academy of Environmental Science,91,10
 2026-12-30,L'Anse,Pickford,55,60
-2026-12-30,Lake Linden-Hubbell,Stephenson,,
+2026-12-30,Lake Linden-Hubbell,Stephenson,61,48
 2026-12-30,Lansing Catholic,Grand Rapids West Catholic,57,56
-2026-12-30,Mason,East Lansing,,
+2026-12-30,Mason,East Lansing,59,51
 2026-12-30,Mason County Central,Hart,,
 2026-12-30,Monroe St Mary Catholic Central,Petersburg Summerfield,44,46
 2026-12-30,Muskegon Catholic Central,East Grand Rapids,60,70
@@ -2660,14 +2660,14 @@ date,home,away,home_score,away_score
 2026-12-30,Saginaw Nouvel Catholic Central,Traverse City St Francis,47,63
 2026-12-30,South Haven,Berrien Springs,43,63
 2026-12-30,Toledo Central Catholic (OH),Findlay (OH),,
-2026-12-30,Toledo St John's Jesuit (OH),Hudsonville,,
+2026-12-30,Toledo St John's Jesuit (OH),Hudsonville,56,59
 2026-12-30,Warren Cousino,Hazel Park,60,56
 2026-12-30,Warren Woods Tower,Fraser,44,40
 2026-12-30,Watervliet,Benton Harbor Countryside Academy,22,46
 2026-12-31,Flushing,To Be Determined,,
-2026-12-31,Jackson Lumen Christi,Traverse City St Francis,,
+2026-12-31,Jackson Lumen Christi,Traverse City St Francis,60,44
 2026-12-31,Kalamazoo Hackett Catholic Prep,To Be Determined,,
-2026-12-31,Union City,Battle Creek St Philip,,
+2026-12-31,Union City,Battle Creek St Philip,68,24
 2027-01-01,Bad Axe,Vassar,,
 2027-01-01,Reed City,Evart,,
 2027-01-01,Vestaburg,Morley Stanwood,,
@@ -3533,7 +3533,6 @@ date,home,away,home_score,away_score
 2027-01-11,Norway,Felch North Dickinson,,
 2027-01-11,Okemos,Mason,,
 2027-01-11,Onekama,Muskegon Catholic Central,,
-2027-01-11,Ontonagon,Lake Linden-Hubbell,,
 2027-01-11,Ottawa Lake Whiteford,Jackson Prep,,
 2027-01-11,Oxford,Sterling Heights Stevenson,,
 2027-01-11,Perry,Corunna,,
