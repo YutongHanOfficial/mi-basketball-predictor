@@ -2625,7 +2625,7 @@ date,home,away,home_score,away_score
 2026-12-30,DeWitt,South Lyon,57,33
 2026-12-30,Dearborn Divine Child,Detroit Martin Luther King,61,49
 2026-12-30,Detroit Pershing,Birmingham Groves,59,78
-2026-12-30,Detroit Western,Port Huron,,
+2026-12-30,Detroit Western,Port Huron,83,52
 2026-12-30,Dollar Bay,Crystal Falls Forest Park,27,67
 2026-12-30,Flint Powers Catholic,Croswell-Lexington,68,55
 2026-12-30,Grand Rapids Covenant Christian,Paw Paw,58,38
@@ -2725,8 +2725,6 @@ date,home,away,home_score,away_score
 2027-01-04,Burton St Thomas More Academy,Beth Haven Baptist Academy,,
 2027-01-04,Caro,Dryden,,
 2027-01-04,Cedarville,St Ignace,,
-2027-01-04,Chassell,Marenisco,,
-2027-01-04,Chassell,Wakefield-Marenisco,,
 2027-01-04,Clarkston,Grand Blanc,,
 2027-01-04,Clinton,Britton Deerfield,,
 2027-01-04,Concord,Hanover-Horton,,
@@ -2773,6 +2771,7 @@ date,home,away,home_score,away_score
 2027-01-04,Union City,Battle Creek Harper Creek,,
 2027-01-04,Utica,Port Huron,,
 2027-01-04,Utica Eisenhower,New Baltimore Anchor Bay,,
+2027-01-04,Wakefield-Marenisco,Chassell,,
 2027-01-04,Warren Woods Tower,Harper Woods,,
 2027-01-04,Waterford Our Lady of the Lakes,Auburn Hills Oakland Christian,,
 2027-01-04,Webberville,Potterville,,
@@ -4031,7 +4030,6 @@ date,home,away,home_score,away_score
 2027-01-15,Eau Claire,St Joseph Michigan Lutheran,,
 2027-01-15,Elk Rapids,Charlevoix,,
 2027-01-15,Elkton-Pigeon-Bay Port Laker,Caro,,
-2027-01-15,Engadine,Newberry,,
 2027-01-15,Essexville Garber,Bay City John Glenn,,
 2027-01-15,Farmington,Livonia Franklin,,
 2027-01-15,Farmington Hills Huda Upper School,Rochester Hills Lutheran Northwest,,
@@ -4802,6 +4800,7 @@ date,home,away,home_score,away_score
 2027-01-22,Edwardsburg,Plainwell,,
 2027-01-22,Elk Rapids,Kingsley,,
 2027-01-22,Elkton-Pigeon-Bay Port Laker,Vassar,,
+2027-01-22,Engadine,Newberry,,
 2027-01-22,Farwell,Midland Bullock Creek,,
 2027-01-22,Fennville,Bridgman,,
 2027-01-22,Fenton,Swartz Creek,,
@@ -6003,7 +6002,6 @@ date,home,away,home_score,away_score
 2027-02-02,New Baltimore Anchor Bay,St Clair Shores Lakeview,,
 2027-02-02,New Boston Huron,Monroe St Mary Catholic Central,,
 2027-02-02,New Buffalo,Westville (IN),,
-2027-02-02,Newberry,St Ignace,,
 2027-02-02,North Branch,Yale,,
 2027-02-02,North Farmington,Livonia Stevenson,,
 2027-02-02,Northville,Dearborn Fordson,,
@@ -7204,6 +7202,7 @@ date,home,away,home_score,away_score
 2027-02-12,New Baltimore Anchor Bay,St Clair,,
 2027-02-12,New Buffalo,Watervliet Grace Christian,,
 2027-02-12,Newaygo,Remus Chippewa Hills,,
+2027-02-12,Newberry,St Ignace,,
 2027-02-12,Niles,Edwardsburg,,
 2027-02-12,North Adams-Jerome,Camden-Frontier,,
 2027-02-12,North Farmington,To Be Determined,,
@@ -7318,6 +7317,7 @@ date,home,away,home_score,away_score
 2027-02-13,Cooks Big Bay de Noc,To Be Determined,,
 2027-02-13,Davison,International Academy of Flint,,
 2027-02-13,Detroit Jalen Rose Leadership Academy,To Be Determined,,
+2027-02-13,Detroit Southeastern,Redford Westfield Prep,,
 2027-02-13,Dexter,To Be Determined,,
 2027-02-13,Fruitport Calvary Christian,To Be Determined,,
 2027-02-13,Gladwin,Maple City Glen Lake,,
@@ -7349,7 +7349,6 @@ date,home,away,home_score,away_score
 2027-02-13,Walled Lake Western,To Be Determined,,
 2027-02-13,Warren Fitzgerald,Detroit East English,,
 2027-02-13,Wyoming Tri-unity Christian,Muskegon Mona Shores,,
-2027-02-14,Detroit Southeastern,To Be Determined,,
 2027-02-15,Adrian,Detroit Communication Media Arts,,
 2027-02-15,Akron-Fairgrove,Saginaw Arts & Sciences Academy,,
 2027-02-15,Atlanta,Boyne Falls,,
