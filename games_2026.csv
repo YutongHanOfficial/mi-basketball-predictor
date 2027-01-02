@@ -2669,6 +2669,7 @@ date,home,away,home_score,away_score
 2026-12-31,Kalamazoo Hackett Catholic Prep,To Be Determined,,
 2026-12-31,Union City,Battle Creek St Philip,68,24
 2027-01-01,Bad Axe,Vassar,53,39
+2027-01-01,Gary 21st Century Academy (IN),Detroit Mumford,76,67
 2027-01-01,Reed City,Evart,73,42
 2027-01-01,Vestaburg,Morley Stanwood,,
 2027-01-02,Benton Harbor,Westland John Glenn,,
@@ -2678,7 +2679,7 @@ date,home,away,home_score,away_score
 2027-01-02,Columbus Africentric Early College (OH),Detroit Voyageur College Prep,,
 2027-01-02,Detroit Cass Tech,Warren Lincoln,,
 2027-01-02,Detroit Martin Luther King,Kalamazoo Central,,
-2027-01-02,Detroit Mumford,Hazel Park,,
+2027-01-02,Detroit Mumford,To Be Determined,,
 2027-01-02,Evart,To Be Determined,,
 2027-01-02,Flint Kearsley,To Be Determined,,
 2027-01-02,Genesee Christian,Laingsburg,,
@@ -2696,7 +2697,7 @@ date,home,away,home_score,away_score
 2027-01-02,Olentangy Liberty (OH),Toledo Central Catholic (OH),,
 2027-01-02,Pewamo-Westphalia,Wyoming Tri-unity Christian,,
 2027-01-02,Portland,Williamston,,
-2027-01-02,Reed City,To Be Determined,,
+2027-01-02,Reed City,Vestaburg,,
 2027-01-02,Rochester,Utica,,
 2027-01-02,Rochester Adams,Walled Lake Northern,,
 2027-01-02,Rochester Hills Stoney Creek,Flint Powers Catholic,,
@@ -2708,12 +2709,12 @@ date,home,away,home_score,away_score
 2027-01-02,Sylvania Northview (OH),Toledo Start (OH),,
 2027-01-02,Toledo Maumee Valley Country Day (OH),Detroit Country Day,,
 2027-01-02,Toledo St Francis De Sales (OH),Cleveland Elyria Catholic (OH),,
-2027-01-02,Vestaburg,To Be Determined,,
 2027-01-02,Whitehall,Allendale,,
 2027-01-02,Wyoming Godwin Heights,Muskegon Orchard View,,
 2027-01-02,Wyoming Kelloggsville,Holland,,
 2027-01-02,Wyoming Lee,Grand Rapids West Catholic,,
 2027-01-03,Center Line Prep Academy,Detroit Community,,
+2027-01-03,Detroit Mumford,Detroit Lincoln-King,,
 2027-01-03,Detroit University Prep Art & Design,Warren Michigan Collegiate,,
 2027-01-03,Detroit Western,Hazel Park,,
 2027-01-03,Inkster American International Academy,Detroit University Prep Science & Math,,
@@ -3236,6 +3237,7 @@ date,home,away,home_score,away_score
 2027-01-08,Detroit Henry Ford,Detroit Davis Aerospace,,
 2027-01-08,Detroit Leadership Academy,Detroit Community,,
 2027-01-08,Detroit Loyola,Dearborn Divine Child,,
+2027-01-08,Detroit Mumford,Detroit Pershing,,
 2027-01-08,Detroit Southeastern,Detroit Cass Tech,,
 2027-01-08,Detroit University Prep Art & Design,Detroit University Prep Science & Math,,
 2027-01-08,Detroit Western,Detroit Renaissance,,
